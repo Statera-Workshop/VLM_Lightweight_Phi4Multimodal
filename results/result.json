@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_phi4mm",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.885,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.073,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 15:13",
+ "notes": "Phi-4-Multimodal 5.6B (Microsoft 2025); weights microsoft/Phi-4-multimodal-instruct; shape 1.000, relation 0.770; parsable replies 200/200; peak VRAM 10.9 GiB; seed 777"
+}
